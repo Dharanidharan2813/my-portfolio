@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dharanidharan S - Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Source Serif 4", "Times New Roman", serif; background: #d9d9d9; color: #111; font-size: 10.1pt; line-height: 1.34; }
+  a { color: #111; text-decoration: none; }
+  .page { width: 210mm; min-height: 297mm; margin: 24px auto; background: #fff; padding: 11mm 14mm 9mm; box-shadow: 0 2px 18px rgba(0,0,0,.18); }
+
+  header { text-align: center; margin-bottom: 8px; }
+  header h1 { font-size: 22pt; font-weight: 700; letter-spacing: .5px; font-variant: small-caps; }
+  header .line { font-size: 9.8pt; margin-top: 3px; }
+  header .line span + span::before { content: "|"; margin: 0 7px; color: #555; }
+  header a { border-bottom: 1px solid #999; }
+
+  h2 { font-size: 11.5pt; font-variant: small-caps; letter-spacing: .4px; font-weight: 600; border-bottom: 1px solid #111; margin: 8px 0 3px; padding-bottom: 1px; }
+
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .row b { font-weight: 600; }
+  .row i, .muted { font-style: italic; }
+  .right { white-space: nowrap; font-size: 10pt; }
+  .entry { margin-bottom: 4px; }
+
+  ul { margin: 2px 0 0 18px; }
+  li { margin-bottom: 1.5px; padding-left: 2px; }
+
+  .skills p { margin-bottom: 2px; }
+  .skills b { font-weight: 600; }
+
+  p.summary { text-align: justify; }
+  .decl { margin-top: 10px; align-items: flex-end; }
+  .sign { font-weight: 600; }
+
+  .bar { position: fixed; top: 14px; right: 14px; display: flex; gap: 8px; font-family: system-ui, sans-serif; }
+  .bar a, .bar button { font: 600 13px system-ui, sans-serif; padding: 9px 15px; border-radius: 6px; border: 1px solid #bbb; background: #fff; color: #111; cursor: pointer; }
+  .bar button { background: #111; color: #fff; border-color: #111; }
+
+  @media print { body { background: #fff; } .page { margin: 0; box-shadow: none; } .bar { display: none; } }
+  @media screen and (max-width: 820px) {
+    .page { width: 100%; margin: 0; padding: 20px 16px; min-height: auto; }
+    .row { flex-direction: column; gap: 0; }
+    header .line span { display: inline-block; }
+    .bar { position: static; justify-content: center; padding: 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="index.html">Back to portfolio</a>
+  <button onclick="window.print()">Save as PDF</button>
+</div>
+
+<div class="page">
+  <header>
+    <h1>Dharanidharan S</h1>
+    <div class="line">
+      <span>Pollachi, Tamil Nadu</span>
+      <span><a href="mailto:dharanidharans1328@gmail.com">dharanidharans1328@gmail.com</a></span>
+      <span><a href="https://www.linkedin.com/in/dharanidharan-s-167085318/">linkedin.com/in/dharanidharan-s-167085318</a></span>
+    </div>
+    <div class="line">
+      <span><a href="https://github.com/Dharanidharan2813">github.com/Dharanidharan2813</a></span>
+      <span><a href="https://dharanidharans.netlify.app">dharanidharans.netlify.app</a></span>
+    </div>
+  </header>
+
+  <h2>Summary</h2>
+  <p class="summary">
+    Software Engineer at Agamnxt LLP building on Frappe, ERPNext and Frappe HRMS, after a one-year internship at
+    Aerele Technologies. Open-source contributor (<span class="nPR">11</span> merged PRs to Frappe); skilled in Python.
+  </p>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><b>Frappe Framework:</b> custom apps, DocTypes, server/client scripts, hooks, scheduler jobs, REST APIs, Bench</p>
+    <p><b>ERPNext:</b> Selling, Buying, Stock, Accounts; custom fields, workflows, reports, print formats</p>
+    <p><b>Frappe HRMS:</b> attendance &amp; shifts, check-ins, leave policies, salary structures, payroll, expense claims</p>
+    <p><b>Languages:</b> Python, JavaScript, SQL, Java, C, HTML, CSS</p>
+    <p><b>Data &amp; Tools:</b> MariaDB/MySQL, Pandas, NumPy, Matplotlib, Git, GitHub, Linux, VS Code</p>
+  </div>
+
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="row"><b>Agamnxt LLP, Tirupur</b><span class="right">Jun 2026 – Present</span></div>
+    <div class="row"><i>Software Engineer (Full-time)</i><span class="right"><i>A collaboration of Aerele Technologies &amp; Tridots</i></span></div>
+    <ul>
+      <li>Develop and customise business applications on the Frappe Framework for client projects.</li>
+      <li>Build DocTypes, server/client scripts, reports and print formats in ERPNext; configure Frappe HRMS.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><b>Aerele Technologies Pvt. Ltd., Tirupur</b><span class="right">Jun 2025 – May 2026</span></div>
+    <div class="row"><i>Software Engineer Intern</i><span></span></div>
+    <ul>
+      <li>Customised ERPNext on live client projects with custom fields, workflows and permissions.</li>
+      <li>Wrote Python and JavaScript scripts to automate business processes.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><b>Data Science Intern</b><span class="right"></span></div>
+    <ul>
+      <li>Cleaned, analysed and visualised datasets in Python with Pandas, NumPy and Matplotlib.</li>
+    </ul>
+  </div>
+
+  <h2>Open-Source Contributions</h2>
+  <div class="entry">
+    <div class="row"><span><b>Frappe, ERPNext &amp; Frappe HRMS</b> | <i><span class="nPR">11</span> merged pull requests (<span id="nCommits">13</span> commits)</i></span><a class="right" href="https://github.com/search?q=author%3ADharanidharan2813+org%3Afrappe&amp;type=commits">GitHub</a></div>
+    <ul>
+      <li>ERPNext Accounts: multi-currency tax, rounding, Payment Entry and bank account fixes; "Partially Billed" status.</li>
+      <li>ERPNext Stock: batch validations. HRMS: half-day attendance sync. Frappe: Auto Repeat on duplication.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="entry">
+    <div class="row"><span><b>Gesture Brightness Control</b> | <i>Python, OpenCV, MediaPipe</i></span><a class="right" href="https://github.com/Dharanidharan2813/Brightness-Project">GitHub</a></div>
+    <ul>
+      <li>Tracks hand landmarks through the webcam and maps the thumb-to-index distance to screen brightness in real time.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span><b>Voice Assistant</b> | <i>Python, SpeechRecognition</i></span><a class="right" href="https://github.com/Dharanidharan2813/Alexa-projects">GitHub</a></div>
+    <ul>
+      <li>Listens for spoken commands and handles tasks such as web searches and playing songs.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><b>Karpagam Institute of Technology, Coimbatore</b><span class="right">2022 – 2026</span></div>
+    <div class="row"><i>B.Tech, Artificial Intelligence and Data Science</i><span></span></div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>Aditya Vidhya Mandir Matric Hr. Sec. School, Pollachi</b><span class="right">2020 – 2022</span></div>
+    <div class="row"><i>Higher Secondary (HSC)</i><span></span></div>
+  </div>
+  <div class="entry">
+    <div class="row"><b>Aditya Vidhya Mandir Matric Hr. Sec. School, Pollachi</b><span class="right">2019 – 2020</span></div>
+    <div class="row"><i>Secondary School (SSLC)</i><span></span></div>
+  </div>
+
+  <h2>Declaration</h2>
+  <p>I hereby declare that the information given above is true and correct to the best of my knowledge and belief.</p>
+  <div class="row decl">
+    <span>Place: Pollachi<br>Date: </span>
+    <span class="sign">(Dharanidharan S)</span>
+  </div>
+</div>
+<script>
+// Uses the contribution data the portfolio last fetched from GitHub (same site, saved in this browser).
+try {
+  const c = JSON.parse(localStorage.getItem('oss-cache-v1') || 'null');
+  if (c && c.d && c.d.prs && c.d.prs.length) {
+    document.querySelectorAll('.nPR').forEach(e => e.textContent = c.d.prs.length);
+    if (c.d.commits) document.getElementById('nCommits').textContent = c.d.commits;
+  }
+} catch (e) {}
+</script>
+</body>
+</html>
